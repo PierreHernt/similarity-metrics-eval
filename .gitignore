@@ -1,0 +1,13 @@
+# Environnement uv (recree localement, pas versionne)
+.venv/
+
+# Donnees volumineuses - transferees via Hugging Face, pas via git
+data/*.csv
+data/*.obo
+
+# Genere automatiquement par evaluate_gene_recall.py
+cache/
+output/
+
+__pycache__/
+*.pyc
